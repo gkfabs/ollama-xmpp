@@ -15,3 +15,10 @@ A python script to discuss with ollama through a jabber client.
 ```Bash
  python3 ./src/main.py --xmpp_host **xmpp hostname** --xmpp_password **xmpp user password**
 ```
+
+Only some accounts may talk to the bot (others are ignored and their contact
+requests refused):
+
+```Bash
+ python3 ./src/main.py ... --allowed_jids me@example.org,partner@example.org
+```
